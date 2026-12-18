@@ -2482,5 +2482,698 @@
     "result": "山东胜",
     "date": "2026-09-29",
     "id": "m276"
+  },
+  {
+    "player1": "p2_auto",
+    "player2": "p47",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "蛾眉月胜",
+    "date": "2026-12-18",
+    "id": "m277"
+  },
+  {
+    "player1": "p8",
+    "player2": "p21",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "冠希胜",
+    "date": "2026-12-18",
+    "id": "m278"
+  },
+  {
+    "player1": "p21",
+    "player2": "p47",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "贝爷胜",
+    "date": "2026-12-18",
+    "id": "m279"
+  },
+  {
+    "player1": "p8",
+    "player2": "p2_auto",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "冠希胜",
+    "date": "2026-12-18",
+    "id": "m280"
+  },
+  {
+    "player1": "p12",
+    "player2": "p47",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "郑强胜",
+    "date": "2026-12-18",
+    "id": "m281"
+  },
+  {
+    "player1": "p1",
+    "player2": "p21",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "LNR.Lyn胜",
+    "date": "2026-12-18",
+    "id": "m282"
+  },
+  {
+    "player1": "p1",
+    "player2": "p2_auto",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "LNR.Lyn胜",
+    "date": "2026-12-18",
+    "id": "m283"
+  },
+  {
+    "player1": "p12",
+    "player2": "p8",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "郑强胜",
+    "date": "2026-12-18",
+    "id": "m284"
+  },
+  {
+    "player1": "p12",
+    "player2": "p8",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "郑强胜",
+    "date": "2026-12-18",
+    "id": "m285"
+  },
+  {
+    "player1": "p99",
+    "player2": "p29",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "官羽东文胜",
+    "date": "2026-12-18",
+    "id": "m286"
+  },
+  {
+    "player1": "p25",
+    "player2": "p19",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "哈拉少胜",
+    "date": "2026-12-18",
+    "id": "m287"
+  },
+  {
+    "player1": "p20",
+    "player2": "p27",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "小云胜",
+    "date": "2026-12-18",
+    "id": "m288"
+  },
+  {
+    "player1": "p43",
+    "player2": "p17",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "DYJ胜",
+    "date": "2026-12-18",
+    "id": "m289"
+  },
+  {
+    "player1": "p19",
+    "player2": "p29",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "艾伦胜",
+    "date": "2026-12-18",
+    "id": "m290"
+  },
+  {
+    "player1": "p17",
+    "player2": "p27",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "7LG胜",
+    "date": "2026-12-18",
+    "id": "m291"
+  },
+  {
+    "player1": "p25",
+    "player2": "p99",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "哈拉少胜",
+    "date": "2026-12-18",
+    "id": "m292"
+  },
+  {
+    "player1": "p43",
+    "player2": "p20",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "DYJ胜",
+    "date": "2026-12-18",
+    "id": "m293"
+  },
+  {
+    "player1": "p20",
+    "player2": "p19",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "小云胜",
+    "date": "2026-12-18",
+    "id": "m294"
+  },
+  {
+    "player1": "p17",
+    "player2": "p99",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "7LG胜",
+    "date": "2026-12-18",
+    "id": "m295"
+  },
+  {
+    "player1": "p20",
+    "player2": "p17",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "小云胜",
+    "date": "2026-12-18",
+    "id": "m296"
+  },
+  {
+    "player1": "p43",
+    "player2": "p25",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "DYJ胜",
+    "date": "2026-12-18",
+    "id": "m297"
+  },
+  {
+    "player1": "p20",
+    "player2": "p25",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "小云胜",
+    "date": "2026-12-18",
+    "id": "m298"
+  },
+  {
+    "player1": "p12",
+    "player2": "p43",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "郑强胜",
+    "date": "2026-12-18",
+    "id": "m299"
+  },
+  {
+    "player1": "p43",
+    "player2": "p20",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "DYJ胜",
+    "date": "2026-12-18",
+    "id": "m300"
+  },
+  {
+    "player1": "p28",
+    "player2": "p49",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "华安胜",
+    "date": "2026-12-18",
+    "id": "m301"
+  },
+  {
+    "player1": "p48",
+    "player2": "p104",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "然胜",
+    "date": "2026-12-18",
+    "id": "m302"
+  },
+  {
+    "player1": "p95",
+    "player2": "p98",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "苏州hum胜",
+    "date": "2026-12-18",
+    "id": "m303"
+  },
+  {
+    "player1": "p49",
+    "player2": "p104",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "兔爷胜",
+    "date": "2026-12-18",
+    "id": "m304"
+  },
+  {
+    "player1": "p98",
+    "player2": "p96",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "魂锁胜",
+    "date": "2026-12-18",
+    "id": "m305"
+  },
+  {
+    "player1": "p28",
+    "player2": "p48",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "华安胜",
+    "date": "2026-12-18",
+    "id": "m306"
+  },
+  {
+    "player1": "p49",
+    "player2": "p98",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "兔爷胜",
+    "date": "2026-12-18",
+    "id": "m307"
+  },
+  {
+    "player1": "p28",
+    "player2": "p95",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "华安胜",
+    "date": "2026-12-18",
+    "id": "m308"
+  },
+  {
+    "player1": "p95",
+    "player2": "p49",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "苏州hum胜",
+    "date": "2026-12-18",
+    "id": "m309"
+  },
+  {
+    "player1": "p28",
+    "player2": "p95",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "华安胜",
+    "date": "2026-12-18",
+    "id": "m310"
+  },
+  {
+    "player1": "p28",
+    "player2": "p43",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "华安胜",
+    "date": "2026-12-18",
+    "id": "m311"
+  },
+  {
+    "player1": "p23",
+    "player2": "p38",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "老陈胜",
+    "date": "2026-12-18",
+    "id": "m312"
+  },
+  {
+    "player1": "p41",
+    "player2": "p46",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "过河胜",
+    "date": "2026-12-18",
+    "id": "m313"
+  },
+  {
+    "player1": "p58",
+    "player2": "p50",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "歌手胜",
+    "date": "2026-12-18",
+    "id": "m314"
+  },
+  {
+    "player1": "p30",
+    "player2": "p31",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "彬哥胜",
+    "date": "2026-12-18",
+    "id": "m315"
+  },
+  {
+    "player1": "p38",
+    "player2": "p46",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "Garls胜",
+    "date": "2026-12-18",
+    "id": "m316"
+  },
+  {
+    "player1": "p31",
+    "player2": "p50",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "一尾鱼胜",
+    "date": "2026-12-18",
+    "id": "m317"
+  },
+  {
+    "player1": "p41",
+    "player2": "p23",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "过河胜",
+    "date": "2026-12-18",
+    "id": "m318"
+  },
+  {
+    "player1": "p30",
+    "player2": "p58",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "彬哥胜",
+    "date": "2026-12-18",
+    "id": "m319"
+  },
+  {
+    "player1": "p58",
+    "player2": "p38",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "歌手胜",
+    "date": "2026-12-18",
+    "id": "m320"
+  },
+  {
+    "player1": "p58",
+    "player2": "p31",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "歌手胜",
+    "date": "2026-12-18",
+    "id": "m321"
+  },
+  {
+    "player1": "p41",
+    "player2": "p30",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "过河胜",
+    "date": "2026-12-18",
+    "id": "m322"
+  },
+  {
+    "player1": "p30",
+    "player2": "p58",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "彬哥胜",
+    "date": "2026-12-18",
+    "id": "m323"
+  },
+  {
+    "player1": "p41",
+    "player2": "p30",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "过河胜",
+    "date": "2026-12-18",
+    "id": "m324"
+  },
+  {
+    "player1": "p28",
+    "player2": "p41",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "华安胜",
+    "date": "2026-12-18",
+    "id": "m325"
+  },
+  {
+    "player1": "p70",
+    "player2": "p74",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "可乐胜",
+    "date": "2026-12-18",
+    "id": "m326"
+  },
+  {
+    "player1": "p51",
+    "player2": "p61",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "老牛胜",
+    "date": "2026-12-18",
+    "id": "m327"
+  },
+  {
+    "player1": "p103",
+    "player2": "p71",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "Xiao胜",
+    "date": "2026-12-18",
+    "id": "m328"
+  },
+  {
+    "player1": "p60",
+    "player2": "p102",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "也许胜",
+    "date": "2026-12-18",
+    "id": "m329"
+  },
+  {
+    "player1": "p74",
+    "player2": "p61",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "爽歪歪胜",
+    "date": "2026-12-18",
+    "id": "m330"
+  },
+  {
+    "player1": "p71",
+    "player2": "p102",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "ST胜",
+    "date": "2026-12-18",
+    "id": "m331"
+  },
+  {
+    "player1": "p70",
+    "player2": "p51",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "可乐胜",
+    "date": "2026-12-18",
+    "id": "m332"
+  },
+  {
+    "player1": "p60",
+    "player2": "p103",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "也许胜",
+    "date": "2026-12-18",
+    "id": "m333"
+  },
+  {
+    "player1": "p103",
+    "player2": "p74",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "Xiao胜",
+    "date": "2026-12-18",
+    "id": "m334"
+  },
+  {
+    "player1": "p103",
+    "player2": "p71",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "Xiao胜",
+    "date": "2026-12-18",
+    "id": "m335"
+  },
+  {
+    "player1": "p60",
+    "player2": "p70",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "也许胜",
+    "date": "2026-12-18",
+    "id": "m336"
+  },
+  {
+    "player1": "p70",
+    "player2": "p103",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "可乐胜",
+    "date": "2026-12-18",
+    "id": "m337"
+  },
+  {
+    "player1": "p60",
+    "player2": "p70",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "也许胜",
+    "date": "2026-12-18",
+    "id": "m338"
+  },
+  {
+    "player1": "p88",
+    "player2": "p89",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "Miss胜",
+    "date": "2026-12-18",
+    "id": "m339"
+  },
+  {
+    "player1": "p69",
+    "player2": "p90",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "舍得哥胜",
+    "date": "2026-12-18",
+    "id": "m340"
+  },
+  {
+    "player1": "p75",
+    "player2": "p84",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "星河胜",
+    "date": "2026-12-18",
+    "id": "m341"
+  },
+  {
+    "player1": "p63",
+    "player2": "p101",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "燎原火胜",
+    "date": "2026-12-18",
+    "id": "m342"
+  },
+  {
+    "player1": "p89",
+    "player2": "p90",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "古吉胜",
+    "date": "2026-12-18",
+    "id": "m343"
+  },
+  {
+    "player1": "p101",
+    "player2": "p84",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "董卓胜",
+    "date": "2026-12-18",
+    "id": "m344"
+  },
+  {
+    "player1": "p88",
+    "player2": "p69",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "Miss胜",
+    "date": "2026-12-18",
+    "id": "m345"
+  },
+  {
+    "player1": "p63",
+    "player2": "p75",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "燎原火胜",
+    "date": "2026-12-18",
+    "id": "m346"
+  },
+  {
+    "player1": "p75",
+    "player2": "p89",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "星河胜",
+    "date": "2026-12-18",
+    "id": "m347"
+  },
+  {
+    "player1": "p69",
+    "player2": "p101",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "舍得哥胜",
+    "date": "2026-12-18",
+    "id": "m348"
+  },
+  {
+    "player1": "p69",
+    "player2": "p75",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "舍得哥胜",
+    "date": "2026-12-18",
+    "id": "m349"
+  },
+  {
+    "player1": "p88",
+    "player2": "p63",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "Miss胜",
+    "date": "2026-12-18",
+    "id": "m350"
+  },
+  {
+    "player1": "p69",
+    "player2": "p63",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "舍得哥胜",
+    "date": "2026-12-18",
+    "id": "m351"
+  },
+  {
+    "player1": "p88",
+    "player2": "p69",
+    "score": "2-0",
+    "type": "天梯",
+    "result": "Miss胜",
+    "date": "2026-12-18",
+    "id": "m352"
+  },
+  {
+    "player1": "p60",
+    "player2": "p88",
+    "score": "2-1",
+    "type": "天梯",
+    "result": "也许胜",
+    "date": "2026-12-18",
+    "id": "m353"
   }
 ]
